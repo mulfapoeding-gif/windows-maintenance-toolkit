@@ -1,0 +1,15 @@
+# Local runtime state and logs - these contain machine-specific paths, not code.
+
+# Daily maintenance logs
+daily-tune-*.log
+*.log
+
+# Undo record for the search-index flags (absolute paths on this machine)
+index-exclusions.json
+
+# Registry snapshots taken by search-index-tune.ps1
+search-index-backup-*.json
+
+# Machine state dumps from the initial audit
+before-state.txt
+power-plan-before.txt
